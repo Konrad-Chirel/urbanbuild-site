@@ -80,6 +80,7 @@ export default function Contact() {
                       className="bg-transparent border-b-2 border-gray-300 focus:border-accent outline-none py-3 text-primary transition-colors placeholder:text-gray-400"
                       placeholder="Jean"
                       type="text"
+                      required
                     />
                   </div>
                   <div className="flex flex-col gap-2">
@@ -90,6 +91,7 @@ export default function Contact() {
                       className="bg-transparent border-b-2 border-gray-300 focus:border-accent outline-none py-3 text-primary transition-colors placeholder:text-gray-400"
                       placeholder="Dupont"
                       type="text"
+                      required
                     />
                   </div>
                 </div>
@@ -102,6 +104,7 @@ export default function Contact() {
                       className="bg-transparent border-b-2 border-gray-300 focus:border-accent outline-none py-3 text-primary transition-colors placeholder:text-gray-400"
                       placeholder="jean.dupont@email.com"
                       type="email"
+                      required
                     />
                   </div>
                   <div className="flex flex-col gap-2">
@@ -112,6 +115,7 @@ export default function Contact() {
                       className="bg-transparent border-b-2 border-gray-300 focus:border-accent outline-none py-3 text-primary transition-colors placeholder:text-gray-400"
                       placeholder="+229 01 00 00 00 00"
                       type="tel"
+                      required
                     />
                   </div>
                 </div>
@@ -121,7 +125,7 @@ export default function Contact() {
                       Type de Projet
                     </label>
                     <div className="relative">
-                      <select className="w-full bg-transparent border-b-2 border-gray-300 focus:border-accent outline-none py-3 text-primary transition-colors appearance-none cursor-pointer">
+                      <select className="w-full bg-transparent border-b-2 border-gray-300 focus:border-accent outline-none py-3 text-primary transition-colors appearance-none cursor-pointer" required>
                         <option disabled selected value="">
                           Sélectionnez une option
                         </option>
@@ -140,7 +144,7 @@ export default function Contact() {
                       Budget Estimé
                     </label>
                     <div className="relative">
-                      <select className="w-full bg-transparent border-b-2 border-gray-300 focus:border-accent outline-none py-3 text-primary transition-colors appearance-none cursor-pointer">
+                      <select className="w-full bg-transparent border-b-2 border-gray-300 focus:border-accent outline-none py-3 text-primary transition-colors appearance-none cursor-pointer" required>
                         <option disabled selected value="">
                           Sélectionnez un budget
                         </option>
@@ -163,6 +167,7 @@ export default function Contact() {
                     className="bg-transparent border-b-2 border-gray-300 focus:border-accent outline-none py-3 text-primary transition-colors placeholder:text-gray-400 resize-none"
                     placeholder="Décrivez brièvement votre projet ou vos exigences..."
                     rows="4"
+                    required
                   ></textarea>
                 </div>
                 <button className="bg-accent text-primary font-bold uppercase tracking-wider px-8 py-4 w-full sm:w-max mt-4 hover:bg-primary hover:text-white transition-colors flex items-center justify-center gap-3">

@@ -82,7 +82,7 @@ const AnimatedCounter = ({ value, suffix = "", prefix = "" }) => {
 };
 
 const Home = () => {
-  const [openFaq, setOpenFaq] = useState(0);
+  const [openFaq, setOpenFaq] = useState(-1);
   const [activeService, setActiveService] = useState('construction');
 
   const toggleFaq = (index) => {

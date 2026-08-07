@@ -17,8 +17,8 @@ const Header = () => {
         <div className="bg-accent py-2 md:h-10 md:py-0 flex items-center justify-between px-2 md:px-8 text-[9px] sm:text-[11px] font-primary font-bold text-primary uppercase tracking-widest border-b border-primary/10">
           <div className="container mx-auto flex flex-col md:flex-row justify-between items-center gap-2 md:gap-0">
             <div className="flex items-center justify-center gap-4 w-full md:w-auto">
-              <a className="flex items-center gap-1 sm:gap-2 hover:text-white transition-colors whitespace-nowrap" href="tel:+15550000000">
-                <div className="bg-primary text-accent p-1 flex items-center justify-center"><span className="material-symbols-outlined text-[12px] sm:text-[14px]">call</span></div>+1 (555) 000-0000
+              <a className="flex items-center gap-1 sm:gap-2 hover:text-white transition-colors whitespace-nowrap" href="tel:+2290197000000">
+                <div className="bg-primary text-accent p-1 flex items-center justify-center"><span className="material-symbols-outlined text-[12px] sm:text-[14px]">call</span></div>+229 01 97 00 00 00
               </a>
               <a className="flex items-center gap-1 sm:gap-2 hover:text-white transition-colors whitespace-nowrap" href="mailto:email@gmail.com">
                 <div className="bg-primary text-accent p-1 flex items-center justify-center"><span className="material-symbols-outlined text-[12px] sm:text-[14px]">mail</span></div>email@gmail.com
