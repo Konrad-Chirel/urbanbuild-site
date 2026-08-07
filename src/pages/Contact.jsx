@@ -110,7 +110,7 @@ export default function Contact() {
                     </label>
                     <input
                       className="bg-transparent border-b-2 border-gray-300 focus:border-accent outline-none py-3 text-primary transition-colors placeholder:text-gray-400"
-                      placeholder="+33 6 00 00 00 00"
+                      placeholder="+229 01 00 00 00 00"
                       type="tel"
                     />
                   </div>
@@ -186,8 +186,8 @@ export default function Contact() {
                     <div className="flex flex-col">
                       <span className="font-primary font-bold uppercase tracking-wider text-sm mb-1 text-white/50">Siège Social</span>
                       <p className="text-white/90">
-                        123 Avenue du Bâtiment<br />
-                        Paris, France 75001
+                        Quartier Haie Vive<br />
+                        Cotonou, Bénin
                       </p>
                     </div>
                   </div>
@@ -197,7 +197,7 @@ export default function Contact() {
                     </span>
                     <div className="flex flex-col">
                       <span className="font-primary font-bold uppercase tracking-wider text-sm mb-1 text-white/50">Téléphone</span>
-                      <p className="text-white/90">+33 1 23 45 67 89</p>
+                      <p className="text-white/90">+229 01 97 00 00 00</p>
                     </div>
                   </div>
                   <div className="flex gap-6 items-start">
@@ -230,7 +230,7 @@ export default function Contact() {
                   <span className="font-primary font-bold uppercase tracking-widest text-primary">
                     Localisation
                   </span>
-                  <a className="text-accent font-bold uppercase text-[11px] flex items-center gap-1 hover:underline" href="https://maps.google.com/?q=Paris" target="_blank" rel="noopener noreferrer">
+                  <a className="text-accent font-bold uppercase text-[11px] flex items-center gap-1 hover:underline" href="https://maps.google.com/?q=Cotonou" target="_blank" rel="noopener noreferrer">
                     Ouvrir Maps <span className="material-symbols-outlined text-[14px]">open_in_new</span>
                   </a>
                 </div>

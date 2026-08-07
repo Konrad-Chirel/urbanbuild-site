@@ -46,11 +46,11 @@ const Footer = () => {
             <div className="space-y-4">
               <div className="flex items-start gap-4 text-white/80">
                 <span className="material-symbols-outlined text-accent">location_on</span>
-                <p>123 Avenue du Bâtiment<br />Paris, France 75001</p>
+                <p>Quartier Haie Vive<br />Cotonou, Bénin</p>
               </div>
               <div className="flex items-center gap-4 text-white/80">
                 <span className="material-symbols-outlined text-accent">call</span>
-                <p>+33 1 23 45 67 89</p>
+                <p>+229 01 97 00 00 00</p>
               </div>
               <div className="flex items-center gap-4 text-white/80">
                 <span className="material-symbols-outlined text-accent">mail</span>
