@@ -148,10 +148,10 @@ export default function Contact() {
                         <option disabled selected value="">
                           Sélectionnez un budget
                         </option>
-                        <option>50k€ - 250k€</option>
-                        <option>250k€ - 1M€</option>
-                        <option>1M€ - 5M€</option>
-                        <option>5M€+</option>
+                        <option>Moins de 50M FCFA</option>
+                        <option>50M - 150M FCFA</option>
+                        <option>150M - 500M FCFA</option>
+                        <option>Plus de 500M FCFA</option>
                       </select>
                       <span className="material-symbols-outlined absolute right-0 top-1/2 -translate-y-1/2 pointer-events-none text-gray-500">
                         expand_more
