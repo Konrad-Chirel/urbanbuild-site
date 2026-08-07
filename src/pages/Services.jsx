@@ -28,7 +28,7 @@ export default function Services() {
               className="flex flex-col gap-4 max-w-2xl"
             >
               <motion.nav variants={fadeUp} className="flex items-center gap-2 text-accent font-primary font-bold text-xs uppercase tracking-widest">
-                <a className="hover:text-white transition-colors" href="#">Accueil</a>
+                <Link className="hover:text-white transition-colors" to="/">Accueil</Link>
                 <span className="material-symbols-outlined text-[14px]">chevron_right</span>
                 <span className="text-white/60">Services</span>
               </motion.nav>
@@ -79,9 +79,11 @@ export default function Services() {
                     <span className="w-2 h-2 bg-accent"></span> Gestion de Projet Complète
                   </li>
                 </motion.ul>
-                <motion.a variants={fadeUp} className="btn-primary mt-4 self-start" href="#">
-                  Discutez de Votre Projet
-                </motion.a>
+                <motion.div variants={fadeUp}>
+                  <Link className="btn-primary mt-4 inline-block" to="/contact">
+                    Discutez de Votre Projet
+                  </Link>
+                </motion.div>
               </motion.div>
             </div>
 
@@ -105,9 +107,11 @@ export default function Services() {
                     <span className="w-2 h-2 bg-accent"></span> Mises à Niveau d'Efficacité Énergétique
                   </li>
                 </motion.ul>
-                <motion.a variants={fadeUp} className="btn-primary mt-4 self-start" href="#">
-                  Discutez de Votre Projet
-                </motion.a>
+                <motion.div variants={fadeUp}>
+                  <Link className="btn-primary mt-4 inline-block" to="/contact">
+                    Discutez de Votre Projet
+                  </Link>
+                </motion.div>
               </motion.div>
               <motion.div 
                 initial="hidden" whileInView="visible" viewport={{ once: true, margin: "-100px" }} variants={fadeUp}
@@ -149,9 +153,11 @@ export default function Services() {
                     <span className="w-2 h-2 bg-accent"></span> Gestion Réglementaire et Permis
                   </li>
                 </motion.ul>
-                <motion.a variants={fadeUp} className="btn-primary mt-4 self-start" href="#">
-                  Discutez de Votre Projet
-                </motion.a>
+                <motion.div variants={fadeUp}>
+                  <Link className="btn-primary mt-4 inline-block" to="/contact">
+                    Discutez de Votre Projet
+                  </Link>
+                </motion.div>
               </motion.div>
             </div>
 
@@ -175,9 +181,11 @@ export default function Services() {
                     <span className="w-2 h-2 bg-accent"></span> LEED & Bâtiment Durable
                   </li>
                 </motion.ul>
-                <motion.a variants={fadeUp} className="btn-primary mt-4 self-start" href="#">
-                  Discutez de Votre Projet
-                </motion.a>
+                <motion.div variants={fadeUp}>
+                  <Link className="btn-primary mt-4 inline-block" to="/contact">
+                    Discutez de Votre Projet
+                  </Link>
+                </motion.div>
               </motion.div>
               <motion.div 
                 initial="hidden" whileInView="visible" viewport={{ once: true, margin: "-100px" }} variants={fadeUp}

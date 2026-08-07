@@ -1,5 +1,6 @@
 import React, { useEffect } from 'react';
 import { motion } from 'framer-motion';
+import { Link } from 'react-router-dom';
 
 const fadeUp = {
   hidden: { opacity: 0, y: 30 },
@@ -151,10 +152,10 @@ export default function About() {
             className="container mx-auto text-center flex flex-col items-center gap-10"
           >
             <h2 className="h2 text-primary max-w-3xl normal-case text-3xl md:text-[36px] xl:text-[46px]">Prêt à commencer votre projet architectural ?</h2>
-            <button className="bg-primary text-white font-bold uppercase tracking-wider text-sm md:text-base px-6 py-4 md:px-10 md:py-5 hover:bg-white hover:text-primary transition-colors flex items-center gap-3 shadow-custom w-full sm:w-auto justify-center">
+            <Link to="/contact" className="bg-primary text-white font-bold uppercase tracking-wider text-sm md:text-base px-6 py-4 md:px-10 md:py-5 hover:bg-white hover:text-primary transition-colors flex items-center gap-3 shadow-custom w-full sm:w-auto justify-center">
               TRAVAILLEZ AVEC NOUS
               <span className="material-symbols-outlined">arrow_forward</span>
-            </button>
+            </Link>
           </motion.div>
         </section>
       </div>

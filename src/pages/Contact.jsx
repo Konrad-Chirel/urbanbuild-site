@@ -1,4 +1,14 @@
+import React, { useState } from 'react';
+
 export default function Contact() {
+  const [isSubmitted, setIsSubmitted] = useState(false);
+
+  const handleSubmit = (e) => {
+    e.preventDefault();
+    // Simulate sending data
+    setIsSubmitted(true);
+  };
+
   return (
     <main className="w-full pt-20">
       <div className="flex flex-col w-full">
@@ -43,7 +53,24 @@ export default function Contact() {
                   Remplissez les détails de votre projet ci-dessous et nos experts vous répondront sous 24 heures ouvrées.
                 </p>
               </div>
-              <form className="flex flex-col gap-8" id="contact-form">
+              {isSubmitted ? (
+                <div className="bg-primary p-12 text-center text-white shadow-custom flex flex-col items-center justify-center gap-6 border-t-4 border-accent h-full min-h-[400px]">
+                  <span className="material-symbols-outlined text-accent text-[80px]" style={{ fontVariationSettings: "'FILL' 1" }}>
+                    check_circle
+                  </span>
+                  <h3 className="h3 text-white">Demande Envoyée !</h3>
+                  <p className="text-white/80 text-lg max-w-md">
+                    Merci pour votre confiance. L'un de nos experts étudiera votre demande et vous contactera très rapidement.
+                  </p>
+                  <button 
+                    onClick={() => setIsSubmitted(false)}
+                    className="mt-6 border-2 border-white text-white font-bold uppercase tracking-wider px-8 py-3 hover:bg-white hover:text-primary transition-colors"
+                  >
+                    Nouvelle Demande
+                  </button>
+                </div>
+              ) : (
+                <form className="flex flex-col gap-8" id="contact-form" onSubmit={handleSubmit}>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
                   <div className="flex flex-col gap-2">
                     <label className="font-primary font-bold uppercase text-sm tracking-wider text-primary">
@@ -143,6 +170,7 @@ export default function Contact() {
                   <span className="material-symbols-outlined text-[20px]">send</span>
                 </button>
               </form>
+              )}
             </div>
 
             {/* Right: Info & Map */}
@@ -202,7 +230,7 @@ export default function Contact() {
                   <span className="font-primary font-bold uppercase tracking-widest text-primary">
                     Localisation
                   </span>
-                  <a className="text-accent font-bold uppercase text-[11px] flex items-center gap-1 hover:underline" href="#">
+                  <a className="text-accent font-bold uppercase text-[11px] flex items-center gap-1 hover:underline" href="https://maps.google.com/?q=Paris" target="_blank" rel="noopener noreferrer">
                     Ouvrir Maps <span className="material-symbols-outlined text-[14px]">open_in_new</span>
                   </a>
                 </div>

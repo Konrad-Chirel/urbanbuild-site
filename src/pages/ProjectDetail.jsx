@@ -1,5 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
+import { Link } from 'react-router-dom';
 
 const fadeUp = {
   hidden: { opacity: 0, y: 30 },
@@ -202,12 +203,12 @@ export default function ProjectDetail() {
                       </div>
                     </li>
                   </ul>
-                  <button className="w-full bg-accent hover:bg-primary text-primary hover:text-white transition-all duration-300 font-primary font-bold uppercase py-4 px-4 flex items-center justify-center gap-2 group tracking-wider text-sm shadow-sm">
+                  <Link to="/contact" className="w-full bg-accent hover:bg-primary text-primary hover:text-white transition-all duration-300 font-primary font-bold uppercase py-4 px-4 flex items-center justify-center gap-2 group tracking-wider text-sm shadow-sm">
                     <span>DISCUTER D'UN PROJET SIMILAIRE</span>
                     <span className="material-symbols-outlined transition-transform group-hover:translate-x-1">
                       arrow_right_alt
                     </span>
-                  </button>
+                  </Link>
                 </div>
               </motion.div>
             </div>
@@ -229,12 +230,12 @@ export default function ProjectDetail() {
                   Projets Similaires
                 </h2>
               </div>
-              <a
+              <Link
+                to="/projects"
                 className="font-primary font-bold text-sm uppercase tracking-wider text-primary border-b-2 border-accent pb-1 hover:text-accent transition-colors"
-                href="#"
               >
                 Voir Tous Les Projets
-              </a>
+              </Link>
             </motion.div>
             
             <motion.div 
@@ -316,9 +317,9 @@ export default function ProjectDetail() {
               Construisons votre vision <span className="text-accent">avec précision</span>.
             </h2>
             <div className="flex flex-col sm:flex-row gap-4 sm:gap-6 justify-center">
-              <button className="btn-primary flex justify-center text-center">
+              <Link to="/contact" className="btn-primary flex justify-center text-center">
                 Démarrer le Projet
-              </button>
+              </Link>
               <button className="btn-outline-white flex justify-center text-center">
                 Télécharger la Brochure
               </button>

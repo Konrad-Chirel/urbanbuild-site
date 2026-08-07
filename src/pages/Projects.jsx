@@ -1,5 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
+import { Link } from 'react-router-dom';
 
 const fadeUp = {
   hidden: { opacity: 0, y: 30 },
@@ -32,7 +33,7 @@ export default function Projects() {
             className="container relative z-10 mx-auto"
           >
             <motion.nav variants={fadeUp} className="flex items-center gap-2 mb-6 text-white/60 font-primary font-bold text-xs uppercase tracking-widest">
-              <a className="hover:text-accent transition-colors" href="#">Accueil</a>
+              <Link className="hover:text-accent transition-colors" to="/">Accueil</Link>
               <span className="material-symbols-outlined text-[14px]">chevron_right</span>
               <span className="text-accent">Projets</span>
             </motion.nav>
@@ -202,8 +203,8 @@ export default function Projects() {
               </p>
             </motion.div>
             <motion.div variants={fadeUp} className="flex flex-col sm:flex-row gap-4 sm:gap-6 w-full lg:w-auto">
-              <a className="btn-primary text-center justify-center flex" href="#">Démarrer le Projet</a>
-              <a className="btn-outline text-center justify-center flex" href="#">Notre Processus</a>
+              <Link className="btn-primary text-center justify-center flex" to="/contact">Démarrer le Projet</Link>
+              <Link className="btn-outline text-center justify-center flex" to="/about">Notre Processus</Link>
             </motion.div>
           </motion.div>
         </section>

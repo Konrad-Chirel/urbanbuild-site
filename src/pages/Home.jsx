@@ -1,5 +1,6 @@
 import React, { useState, useRef, useEffect } from 'react';
 import { motion, AnimatePresence, useInView } from 'framer-motion';
+import { Link } from 'react-router-dom';
 import Carousel from '../components/Carousel';
 
 const fadeUp = {
@@ -122,12 +123,12 @@ const Home = () => {
               De la conception à l'achèvement, nous veillons à ce que chaque détail soit optimisé pour la solidité et l'endurance.
             </motion.p>
             <motion.div variants={fadeUp} className="flex flex-row gap-2 sm:gap-4 pt-4 w-full md:w-auto">
-              <button className="flex-1 md:flex-none bg-accent text-primary font-bold uppercase tracking-wider text-[11px] sm:text-base px-2 sm:px-8 py-3 sm:py-4 border-2 border-accent hover:bg-transparent hover:text-accent transition-colors text-center whitespace-nowrap">
+              <Link to="/projects" className="flex-1 md:flex-none bg-accent text-primary font-bold uppercase tracking-wider text-[11px] sm:text-base px-2 sm:px-8 py-3 sm:py-4 border-2 border-accent hover:bg-transparent hover:text-accent transition-colors text-center whitespace-nowrap">
                 Nos Projets
-              </button>
-              <button className="flex-1 md:flex-none border-2 border-white text-white font-bold uppercase tracking-wider text-[11px] sm:text-base px-2 sm:px-8 py-3 sm:py-4 hover:bg-white hover:text-primary transition-colors text-center whitespace-nowrap">
+              </Link>
+              <Link to="/contact" className="flex-1 md:flex-none border-2 border-white text-white font-bold uppercase tracking-wider text-[11px] sm:text-base px-2 sm:px-8 py-3 sm:py-4 hover:bg-white hover:text-primary transition-colors text-center whitespace-nowrap">
                 Nous Contacter
-              </button>
+              </Link>
             </motion.div>
           </motion.div>
         </div>
@@ -152,9 +153,9 @@ const Home = () => {
                 Forts de plus de 17 ans d'expérience, nous avons bâti notre réputation sur l'excellence, la sécurité et le respect strict des délais sur tous nos chantiers.
               </motion.p>
               <motion.div variants={fadeUp}>
-                <button className="bg-primary text-white font-bold uppercase tracking-wider px-8 py-4 hover:bg-primary/90 transition-colors">
+                <Link to="/about" className="inline-block bg-primary text-white font-bold uppercase tracking-wider px-8 py-4 hover:bg-primary/90 transition-colors">
                   En Savoir Plus
-                </button>
+                </Link>
               </motion.div>
             </motion.div>
             <motion.div 
@@ -270,12 +271,12 @@ const Home = () => {
                           </li>
                         ))}
                       </ul>
-                      <button className="flex items-center bg-accent text-primary font-bold uppercase tracking-wider pl-8 pr-2 py-2 w-max hover:bg-primary hover:text-white transition-colors group">
+                      <Link to="/services" className="inline-flex items-center bg-accent text-primary font-bold uppercase tracking-wider pl-8 pr-2 py-2 w-max hover:bg-primary hover:text-white transition-colors group">
                         <span className="mr-6 py-2">EN SAVOIR PLUS</span>
                         <div className="bg-primary text-white group-hover:bg-accent group-hover:text-primary w-10 h-10 flex items-center justify-center transition-colors">
                           <span className="material-symbols-outlined text-sm">arrow_forward_ios</span>
                         </div>
-                      </button>
+                      </Link>
                     </div>
                   </div>
                 </motion.div>
