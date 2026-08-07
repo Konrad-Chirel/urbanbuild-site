@@ -1,0 +1,72 @@
+import React from 'react';
+import { Link } from 'react-router-dom';
+
+const Footer = () => {
+  return (
+    <footer className="bg-primary text-white mt-16 pt-16 pb-8">
+      <div className="container mx-auto">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
+          {/* Logo & Description */}
+          <div className="space-y-6">
+            <div className="flex items-center gap-3">
+              <svg width="32" height="32" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" className="text-accent">
+                <path d="M50 5L90 28V72L50 95L10 72V28L50 5Z" stroke="currentColor" strokeWidth="8" strokeLinejoin="bevel"/>
+                <path d="M50 5V40M10 28L50 40M90 28L50 40M50 40V95M10 72L50 40M90 72L50 40" stroke="currentColor" strokeWidth="4" strokeLinejoin="bevel" opacity="0.5"/>
+              </svg>
+              <span className="font-primary font-bold uppercase tracking-tight text-2xl">URBANBUILD</span>
+            </div>
+            <p className="text-white/70 max-w-sm">
+              Excellence constructive et précision industrielle pour vos projets d'architecture moderne.
+            </p>
+            <div className="flex gap-4 pt-2">
+              <a href="#" className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-accent hover:text-primary transition-colors">
+                <span className="material-symbols-outlined text-[18px]">share</span>
+              </a>
+              <a href="#" className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-accent hover:text-primary transition-colors">
+                <span className="material-symbols-outlined text-[18px]">link</span>
+              </a>
+            </div>
+          </div>
+
+          {/* Navigation */}
+          <div className="space-y-6">
+            <h4 className="font-primary font-bold text-xl uppercase tracking-wider text-accent">Navigation</h4>
+            <nav className="flex flex-col gap-3 font-semibold uppercase text-sm">
+              <Link to="/" className="text-white/80 hover:text-accent transition-colors">Accueil</Link>
+              <Link to="/about" className="text-white/80 hover:text-accent transition-colors">À Propos</Link>
+              <Link to="/services" className="text-white/80 hover:text-accent transition-colors">Services</Link>
+              <Link to="/projects" className="text-white/80 hover:text-accent transition-colors">Projets</Link>
+              <Link to="/contact" className="text-white/80 hover:text-accent transition-colors">Contact</Link>
+            </nav>
+          </div>
+
+          {/* Contact Info */}
+          <div className="space-y-6">
+            <h4 className="font-primary font-bold text-xl uppercase tracking-wider text-accent">Contact</h4>
+            <div className="space-y-4">
+              <div className="flex items-start gap-4 text-white/80">
+                <span className="material-symbols-outlined text-accent">location_on</span>
+                <p>123 Avenue du Bâtiment<br />Paris, France 75001</p>
+              </div>
+              <div className="flex items-center gap-4 text-white/80">
+                <span className="material-symbols-outlined text-accent">call</span>
+                <p>+33 1 23 45 67 89</p>
+              </div>
+              <div className="flex items-center gap-4 text-white/80">
+                <span className="material-symbols-outlined text-accent">mail</span>
+                <p>contact@urbanbuild.fr</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        {/* Copyright */}
+        <div className="border-t border-white/10 pt-8 text-center text-white/50 text-sm font-semibold uppercase tracking-wider">
+          © {new Date().getFullYear()} UrbanBuild. Tous droits réservés.
+        </div>
+      </div>
+    </footer>
+  );
+};
+
+export default Footer;
