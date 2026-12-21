@@ -1,8 +1,7 @@
 import React from 'react';
-import { Link, useLocation, useNavigate } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 
 export default function NotFound() {
-  const location = useLocation();
   const navigate = useNavigate();
 
   return (
@@ -29,14 +28,6 @@ export default function NotFound() {
           L&apos;adresse demandée est introuvable ou a été déplacée. Revenez à l&apos;accueil pour
           découvrir nos services et réalisations.
         </p>
-
-        <div className="w-full max-w-md inline-flex items-center gap-2.5 px-4 py-2.5 border border-white/15 bg-white/5 font-mono text-xs text-white/80 overflow-hidden">
-          <span className="w-2 h-2 rounded-full bg-accent shrink-0" />
-          <span className="truncate">{location.pathname}</span>
-          <span className="ml-auto px-2 py-0.5 bg-white/10 text-[10px] font-semibold shrink-0">
-            HTTP 404
-          </span>
-        </div>
 
         <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3 pt-2 w-full sm:w-auto">
           <Link
