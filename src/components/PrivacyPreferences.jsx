@@ -1,16 +1,16 @@
 import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 
-const STORAGE_KEY = 'urbanbuild_cookie_consent_v1';
-const OPEN_EVENT = 'urbanbuild:open-cookie-settings';
+const STORAGE_KEY = 'urbanbuild_privacy_prefs_v1';
+const OPEN_EVENT = 'urbanbuild:open-privacy-prefs';
 
-export function openCookieSettings() {
+export function openPrivacyPreferences() {
   if (typeof window !== 'undefined') {
     window.dispatchEvent(new CustomEvent(OPEN_EVENT));
   }
 }
 
-export default function CookieConsent() {
+export default function PrivacyPreferences() {
   const [open, setOpen] = useState(false);
 
   useEffect(() => {
@@ -42,7 +42,7 @@ export default function CookieConsent() {
   return (
     <aside
       role="dialog"
-      aria-label="Gestion des cookies"
+      aria-label="Préférences de confidentialité"
       className="fixed bottom-4 left-4 right-4 sm:left-auto sm:right-6 sm:bottom-6 sm:max-w-[440px] z-[80] bg-primary text-white border border-white/15 shadow-2xl p-5"
     >
       <div className="flex items-start gap-3">
@@ -50,7 +50,7 @@ export default function CookieConsent() {
           aria-hidden="true"
           className="w-9 h-9 bg-white/10 text-accent flex items-center justify-center shrink-0"
         >
-          <span className="material-symbols-outlined text-[20px]">cookie</span>
+          <span className="material-symbols-outlined text-[20px]">shield</span>
         </span>
         <div className="space-y-1.5">
           <h2 className="font-primary font-bold uppercase tracking-wider text-sm text-white">

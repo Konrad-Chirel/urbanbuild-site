@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { openCookieSettings } from './CookieConsent';
+import { openPrivacyPreferences } from './PrivacyPreferences';
 
 const Footer = () => {
   return (
@@ -73,7 +73,7 @@ const Footer = () => {
             </Link>
             <button
               type="button"
-              onClick={openCookieSettings}
+              onClick={openPrivacyPreferences}
               className="hover:text-accent transition-colors uppercase cursor-pointer"
             >
               Cookies
