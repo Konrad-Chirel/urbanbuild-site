@@ -115,8 +115,9 @@ html.dark .bg-background {
   background-color: #0e1014;
 }
 
-html.dark .bg-surface {
-  background-color: #14171d;
+html.dark .bg-surface,
+html.dark .bg-\[\#f9f9f9\] {
+  background-color: #12151b;
 }
 
 html.dark section.bg-white,
@@ -124,14 +125,19 @@ html.dark main.bg-white,
 html.dark div.bg-white,
 html.dark article.bg-white,
 html.dark button.bg-white {
-  background-color: #161a22;
+  background-color: #0e1014;
 }
 
 html.dark .bg-surface .bg-white,
+html.dark .bg-\[\#f9f9f9\] .bg-white,
 html.dark .shadow-custom.bg-white,
 html.dark .shadow-sm.bg-white {
   background-color: #1a1f29;
   border-color: rgba(255, 255, 255, 0.08);
+}
+
+html.dark div.bg-\[\#f9f9f9\] {
+  background-color: #1a1f29;
 }
 
 html.dark .bg-gray-50,
