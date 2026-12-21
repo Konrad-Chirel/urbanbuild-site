@@ -1,5 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
+import { openCookieSettings } from './CookieConsent';
 
 const Footer = () => {
   return (
@@ -60,9 +61,24 @@ const Footer = () => {
           </div>
         </div>
 
-        {/* Copyright */}
-        <div className="border-t border-white/10 pt-8 text-center text-white/50 text-sm font-semibold uppercase tracking-wider">
-          © {new Date().getFullYear()} UrbanBuild. Tous droits réservés.
+        {/* Copyright & Legal */}
+        <div className="border-t border-white/10 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-white/50 text-xs sm:text-sm font-semibold uppercase tracking-wider">
+          <span>© {new Date().getFullYear()} UrbanBuild. Tous droits réservés.</span>
+          <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2">
+            <Link to="/confidentialite" className="hover:text-accent transition-colors">
+              Confidentialité
+            </Link>
+            <Link to="/cgu" className="hover:text-accent transition-colors">
+              CGU
+            </Link>
+            <button
+              type="button"
+              onClick={openCookieSettings}
+              className="hover:text-accent transition-colors uppercase cursor-pointer"
+            >
+              Cookies
+            </button>
+          </div>
         </div>
       </div>
     </footer>

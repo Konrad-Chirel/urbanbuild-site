@@ -2,9 +2,13 @@ import React, { useState } from 'react';
 
 export default function Contact() {
   const [isSubmitted, setIsSubmitted] = useState(false);
+  const [honeypot, setHoneypot] = useState('');
 
   const handleSubmit = (e) => {
     e.preventDefault();
+    if (honeypot.trim().length > 0) {
+      return;
+    }
     // Simulate sending data
     setIsSubmitted(true);
   };
@@ -71,6 +75,16 @@ export default function Contact() {
                 </div>
               ) : (
                 <form className="flex flex-col gap-8" id="contact-form" onSubmit={handleSubmit}>
+                <input
+                  type="text"
+                  name="company_website"
+                  tabIndex={-1}
+                  autoComplete="off"
+                  aria-hidden="true"
+                  value={honeypot}
+                  onChange={(e) => setHoneypot(e.target.value)}
+                  className="sr-only"
+                />
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
                   <div className="flex flex-col gap-2">
                     <label className="font-primary font-bold uppercase text-sm tracking-wider text-primary">
