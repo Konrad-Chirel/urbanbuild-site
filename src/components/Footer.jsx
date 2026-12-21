@@ -32,29 +32,29 @@ const Footer = () => {
           {/* Navigation */}
           <div className="space-y-6">
             <h4 className="font-primary font-bold text-xl uppercase tracking-wider text-accent">Navigation</h4>
-            <nav className="flex flex-col gap-3 font-semibold uppercase text-sm">
-              <Link to="/" className="text-white/80 hover:text-accent transition-colors">Accueil</Link>
-              <Link to="/about" className="text-white/80 hover:text-accent transition-colors">À Propos</Link>
-              <Link to="/services" className="text-white/80 hover:text-accent transition-colors">Services</Link>
-              <Link to="/projects" className="text-white/80 hover:text-accent transition-colors">Projets</Link>
-              <Link to="/contact" className="text-white/80 hover:text-accent transition-colors">Contact</Link>
+            <nav className="flex flex-col gap-3.5 font-semibold uppercase text-base tracking-wide">
+              <Link to="/" className="text-white/85 hover:text-accent transition-colors py-0.5">Accueil</Link>
+              <Link to="/about" className="text-white/85 hover:text-accent transition-colors py-0.5">À Propos</Link>
+              <Link to="/services" className="text-white/85 hover:text-accent transition-colors py-0.5">Services</Link>
+              <Link to="/projects" className="text-white/85 hover:text-accent transition-colors py-0.5">Projets</Link>
+              <Link to="/contact" className="text-white/85 hover:text-accent transition-colors py-0.5">Contact</Link>
             </nav>
           </div>
 
           {/* Contact Info */}
           <div className="space-y-6">
             <h4 className="font-primary font-bold text-xl uppercase tracking-wider text-accent">Contact</h4>
-            <div className="space-y-4">
-              <div className="flex items-start gap-4 text-white/80">
-                <span className="material-symbols-outlined text-accent">location_on</span>
+            <div className="space-y-4 text-base">
+              <div className="flex items-start gap-4 text-white/85">
+                <span className="material-symbols-outlined text-accent text-[22px] mt-0.5">location_on</span>
                 <p>Quartier Haie Vive<br />Cotonou, Bénin</p>
               </div>
-              <div className="flex items-center gap-4 text-white/80">
-                <span className="material-symbols-outlined text-accent">call</span>
+              <div className="flex items-center gap-4 text-white/85">
+                <span className="material-symbols-outlined text-accent text-[22px]">call</span>
                 <p>+229 01 97 00 00 00</p>
               </div>
-              <div className="flex items-center gap-4 text-white/80">
-                <span className="material-symbols-outlined text-accent">mail</span>
+              <div className="flex items-center gap-4 text-white/85">
+                <span className="material-symbols-outlined text-accent text-[22px]">mail</span>
                 <p>contact@urbanbuild.fr</p>
               </div>
             </div>
