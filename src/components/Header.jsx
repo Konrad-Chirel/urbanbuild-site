@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
+import ThemeToggle from './ThemeToggle';
 
 const Header = () => {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
@@ -55,7 +56,9 @@ const Header = () => {
               <span className="text-accent">/</span>
               <Link to="/contact" className={`transition-colors ${pathname === '/contact' ? 'text-accent' : 'text-white/70 hover:text-accent'}`}>Contact</Link>
               
-              <Link to="/contact" className="ml-4 flex items-center bg-white text-primary hover:bg-white/90 transition-colors">
+              <ThemeToggle className="ml-2" />
+
+              <Link to="/contact" className="ml-2 flex items-center bg-white text-primary hover:bg-white/90 transition-colors">
                 <span className="px-6 py-3 font-bold text-sm tracking-wider">DEVIS GRATUIT</span>
                 <div className="bg-primary text-white w-10 h-10 flex items-center justify-center m-1">
                   <span className="material-symbols-outlined text-sm font-bold">north_east</span>
@@ -64,7 +67,8 @@ const Header = () => {
             </nav>
 
             {/* Mobile Actions */}
-            <div className="flex items-center md:hidden">
+            <div className="flex items-center gap-2 md:hidden">
+              <ThemeToggle />
               <button onClick={toggleMobileMenu} className="w-10 h-10 flex items-center justify-center text-white focus:outline-none">
                 <span className="material-symbols-outlined text-[32px]">{isMobileMenuOpen ? 'close' : 'menu'}</span>
               </button>
