@@ -21,8 +21,8 @@ const Header = () => {
               <a className="flex items-center gap-1 sm:gap-2 hover:text-white transition-colors whitespace-nowrap" href="tel:+2290197000000">
                 <div className="bg-primary text-accent p-1 flex items-center justify-center"><span className="material-symbols-outlined text-[12px] sm:text-[14px]">call</span></div>+229 01 97 00 00 00
               </a>
-              <a className="flex items-center gap-1 sm:gap-2 hover:text-white transition-colors whitespace-nowrap" href="mailto:email@gmail.com">
-                <div className="bg-primary text-accent p-1 flex items-center justify-center"><span className="material-symbols-outlined text-[12px] sm:text-[14px]">mail</span></div>email@gmail.com
+              <a className="flex items-center gap-1 sm:gap-2 hover:text-white transition-colors whitespace-nowrap" href="mailto:contact@urbanbuild.fr">
+                <div className="bg-primary text-accent p-1 flex items-center justify-center"><span className="material-symbols-outlined text-[12px] sm:text-[14px]">mail</span></div>contact@urbanbuild.fr
               </a>
             </div>
             <div className="hidden md:flex items-center gap-6">

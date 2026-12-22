@@ -3,10 +3,11 @@ import React, { useState } from 'react';
 export default function Contact() {
   const [isSubmitted, setIsSubmitted] = useState(false);
   const [honeypot, setHoneypot] = useState('');
+  const [mountedAt] = useState(() => Date.now());
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    if (honeypot.trim().length > 0) {
+    if (honeypot.trim().length > 0 || Date.now() - mountedAt < 1200) {
       return;
     }
     // Simulate sending data
@@ -94,6 +95,7 @@ export default function Contact() {
                       className="bg-transparent border-b-2 border-gray-300 focus:border-accent outline-none py-3 text-primary transition-colors placeholder:text-gray-400"
                       placeholder="Jean"
                       type="text"
+                      maxLength={80}
                       required
                     />
                   </div>
@@ -105,6 +107,7 @@ export default function Contact() {
                       className="bg-transparent border-b-2 border-gray-300 focus:border-accent outline-none py-3 text-primary transition-colors placeholder:text-gray-400"
                       placeholder="Dupont"
                       type="text"
+                      maxLength={80}
                       required
                     />
                   </div>
@@ -118,6 +121,7 @@ export default function Contact() {
                       className="bg-transparent border-b-2 border-gray-300 focus:border-accent outline-none py-3 text-primary transition-colors placeholder:text-gray-400"
                       placeholder="jean.dupont@email.com"
                       type="email"
+                      maxLength={160}
                       required
                     />
                   </div>
@@ -129,6 +133,7 @@ export default function Contact() {
                       className="bg-transparent border-b-2 border-gray-300 focus:border-accent outline-none py-3 text-primary transition-colors placeholder:text-gray-400"
                       placeholder="+229 01 00 00 00 00"
                       type="tel"
+                      maxLength={30}
                       required
                     />
                   </div>
@@ -139,8 +144,8 @@ export default function Contact() {
                       Type de Projet
                     </label>
                     <div className="relative">
-                      <select className="w-full bg-transparent border-b-2 border-gray-300 focus:border-accent outline-none py-3 text-primary transition-colors appearance-none cursor-pointer" required>
-                        <option disabled selected value="">
+                      <select defaultValue="" className="w-full bg-transparent border-b-2 border-gray-300 focus:border-accent outline-none py-3 text-primary transition-colors appearance-none cursor-pointer" required>
+                        <option disabled value="">
                           Sélectionnez une option
                         </option>
                         <option>Bâtiment Industriel</option>
@@ -158,8 +163,8 @@ export default function Contact() {
                       Budget Estimé
                     </label>
                     <div className="relative">
-                      <select className="w-full bg-transparent border-b-2 border-gray-300 focus:border-accent outline-none py-3 text-primary transition-colors appearance-none cursor-pointer" required>
-                        <option disabled selected value="">
+                      <select defaultValue="" className="w-full bg-transparent border-b-2 border-gray-300 focus:border-accent outline-none py-3 text-primary transition-colors appearance-none cursor-pointer" required>
+                        <option disabled value="">
                           Sélectionnez un budget
                         </option>
                         <option>Moins de 50M FCFA</option>
@@ -181,6 +186,7 @@ export default function Contact() {
                     className="bg-transparent border-b-2 border-gray-300 focus:border-accent outline-none py-3 text-primary transition-colors placeholder:text-gray-400 resize-none"
                     placeholder="Décrivez brièvement votre projet ou vos exigences..."
                     rows="4"
+                    maxLength={2000}
                     required
                   ></textarea>
                 </div>
